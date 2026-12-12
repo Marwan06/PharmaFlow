@@ -1,0 +1,64 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Dashboard"
+    },
+    {
+      "path": "/login",
+      "title": "Login"
+    },
+    {
+      "path": "/dashboard",
+      "title": "Dashboard"
+    },
+    {
+      "path": "/employees",
+      "title": "Employees"
+    },
+    {
+      "path": "/departments",
+      "title": "Departments"
+    },
+    {
+      "path": "/pharmacies",
+      "title": "Pharmacies"
+    },
+    {
+      "path": "/suppliers",
+      "title": "Suppliers"
+    },
+    {
+      "path": "/warehouses",
+      "title": "Warehouses"
+    },
+    {
+      "path": "/inventory",
+      "title": "Inventory"
+    },
+    {
+      "path": "/purchases",
+      "title": "Purchases"
+    },
+    {
+      "path": "/sales",
+      "title": "Sales"
+    },
+    {
+      "path": "/deliveries",
+      "title": "Deliveries"
+    },
+    {
+      "path": "/finance",
+      "title": "Finance"
+    },
+    {
+      "path": "/reports",
+      "title": "Reports"
+    },
+    {
+      "path": "/settings",
+      "title": "Settings"
+    }
+  ]
+}
